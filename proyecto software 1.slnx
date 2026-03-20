@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CapaDatos/CapaDatos.vbproj" />
+  <Project Path="CapaEntidades/CapaEntidades.vbproj" />
+  <Project Path="CapaNegocios/CapaNegocios.vbproj" />
+  <Project Path="CapaPresentacion.1/CapaPresentacion.1.vbproj" />
+  <Project Path="proyecto software 1/proyecto software 1.vbproj" />
+</Solution>
