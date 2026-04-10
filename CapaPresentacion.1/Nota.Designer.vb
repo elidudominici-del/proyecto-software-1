@@ -1,9 +1,8 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class Nota
-    Inherits System.Windows.Forms.Form
-
+    Inherits MaterialSkin.Controls.MaterialForm
     'Form reemplaza a Dispose para limpiar la lista de componentes.
-    <System.Diagnostics.DebuggerNonUserCode()> _
+    <System.Diagnostics.DebuggerNonUserCode()>
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
             If disposing AndAlso components IsNot Nothing Then
@@ -20,11 +19,11 @@ Partial Class Nota
     'NOTA: el Diseñador de Windows Forms necesita el siguiente procedimiento
     'Se puede modificar usando el Diseñador de Windows Forms.  
     'No lo modifique con el editor de código.
-    <System.Diagnostics.DebuggerStepThrough()> _
+    <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         Dim DataGridViewCellStyle1 As DataGridViewCellStyle = New DataGridViewCellStyle()
-        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Nota))
         TabPage3 = New TabPage()
+        BtnGenerarReporte2 = New Button()
         tbxNota2 = New Label()
         tbxNota3 = New Label()
         tbxNota = New Label()
@@ -48,37 +47,20 @@ Partial Class Nota
         DgvListado = New DataGridView()
         Label8 = New Label()
         PanelEstudiantes = New Panel()
-        Pclogo = New PictureBox()
-        PictureBox4 = New PictureBox()
-        PictureBox3 = New PictureBox()
-        PictureBox2 = New PictureBox()
-        PictureBox1 = New PictureBox()
-        Button4 = New Button()
-        Button3 = New Button()
-        Button2 = New Button()
-        txtestudiante = New Button()
-        Label1 = New Label()
-        Panel2 = New Panel()
-        Panel1 = New Panel()
+        BtnMaestro = New Button()
         TabPage3.SuspendLayout()
         CType(DgbRegistroNotas, ComponentModel.ISupportInitialize).BeginInit()
         TabControl2.SuspendLayout()
         TabPage4.SuspendLayout()
         CType(DgvListado, ComponentModel.ISupportInitialize).BeginInit()
         PanelEstudiantes.SuspendLayout()
-        CType(Pclogo, ComponentModel.ISupportInitialize).BeginInit()
-        CType(PictureBox4, ComponentModel.ISupportInitialize).BeginInit()
-        CType(PictureBox3, ComponentModel.ISupportInitialize).BeginInit()
-        CType(PictureBox2, ComponentModel.ISupportInitialize).BeginInit()
-        CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
-        Panel2.SuspendLayout()
-        Panel1.SuspendLayout()
         SuspendLayout()
         ' 
         ' TabPage3
         ' 
         TabPage3.BackColor = SystemColors.ActiveBorder
         TabPage3.BorderStyle = BorderStyle.FixedSingle
+        TabPage3.Controls.Add(BtnGenerarReporte2)
         TabPage3.Controls.Add(tbxNota2)
         TabPage3.Controls.Add(tbxNota3)
         TabPage3.Controls.Add(tbxNota)
@@ -99,9 +81,19 @@ Partial Class Nota
         TabPage3.Location = New Point(4, 27)
         TabPage3.Name = "TabPage3"
         TabPage3.Padding = New Padding(3)
-        TabPage3.Size = New Size(592, 419)
+        TabPage3.Size = New Size(978, 690)
         TabPage3.TabIndex = 0
         TabPage3.Text = "RegistroNotas"
+        ' 
+        ' BtnGenerarReporte2
+        ' 
+        BtnGenerarReporte2.BackColor = SystemColors.ActiveBorder
+        BtnGenerarReporte2.Location = New Point(288, 113)
+        BtnGenerarReporte2.Name = "BtnGenerarReporte2"
+        BtnGenerarReporte2.Size = New Size(87, 27)
+        BtnGenerarReporte2.TabIndex = 22
+        BtnGenerarReporte2.Text = "REPORTE"
+        BtnGenerarReporte2.UseVisualStyleBackColor = False
         ' 
         ' tbxNota2
         ' 
@@ -177,7 +169,7 @@ Partial Class Nota
         DataGridViewCellStyle1.BackColor = Color.Cyan
         DgbRegistroNotas.RowsDefaultCellStyle = DataGridViewCellStyle1
         DgbRegistroNotas.ShowEditingIcon = False
-        DgbRegistroNotas.Size = New Size(594, 273)
+        DgbRegistroNotas.Size = New Size(720, 325)
         DgbRegistroNotas.TabIndex = 14
         ' 
         ' Label7
@@ -198,14 +190,14 @@ Partial Class Nota
         ' 
         ' TbxApellidos
         ' 
-        TbxApellidos.Location = New Point(278, 87)
+        TbxApellidos.Location = New Point(108, 90)
         TbxApellidos.Name = "TbxApellidos"
         TbxApellidos.Size = New Size(119, 23)
         TbxApellidos.TabIndex = 8
         ' 
         ' TbxNombres
         ' 
-        TbxNombres.Location = New Point(278, 36)
+        TbxNombres.Location = New Point(108, 45)
         TbxNombres.Name = "TbxNombres"
         TbxNombres.Size = New Size(119, 23)
         TbxNombres.TabIndex = 6
@@ -213,7 +205,7 @@ Partial Class Nota
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(278, 69)
+        Label3.Location = New Point(122, 71)
         Label3.Name = "Label3"
         Label3.Size = New Size(59, 15)
         Label3.TabIndex = 4
@@ -222,7 +214,7 @@ Partial Class Nota
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(278, 18)
+        Label2.Location = New Point(132, 27)
         Label2.Name = "Label2"
         Label2.Size = New Size(59, 15)
         Label2.TabIndex = 3
@@ -251,7 +243,7 @@ Partial Class Nota
         ' BtnAgregar
         ' 
         BtnAgregar.BackColor = SystemColors.ActiveBorder
-        BtnAgregar.Location = New Point(1, 21)
+        BtnAgregar.Location = New Point(3, 23)
         BtnAgregar.Name = "BtnAgregar"
         BtnAgregar.Size = New Size(87, 27)
         BtnAgregar.TabIndex = 0
@@ -267,7 +259,7 @@ Partial Class Nota
         TabControl2.Location = New Point(0, 0)
         TabControl2.Name = "TabControl2"
         TabControl2.SelectedIndex = 0
-        TabControl2.Size = New Size(600, 450)
+        TabControl2.Size = New Size(986, 721)
         TabControl2.TabIndex = 0
         ' 
         ' TabPage4
@@ -280,7 +272,7 @@ Partial Class Nota
         TabPage4.Location = New Point(4, 27)
         TabPage4.Name = "TabPage4"
         TabPage4.Padding = New Padding(3)
-        TabPage4.Size = New Size(592, 419)
+        TabPage4.Size = New Size(962, 690)
         TabPage4.TabIndex = 1
         TabPage4.Text = "Listado"
         TabPage4.UseVisualStyleBackColor = True
@@ -318,164 +310,33 @@ Partial Class Nota
         ' 
         PanelEstudiantes.Controls.Add(TabControl2)
         PanelEstudiantes.Dock = DockStyle.Fill
-        PanelEstudiantes.Location = New Point(200, 0)
+        PanelEstudiantes.Location = New Point(3, 64)
         PanelEstudiantes.Name = "PanelEstudiantes"
-        PanelEstudiantes.Size = New Size(600, 450)
+        PanelEstudiantes.Size = New Size(986, 721)
         PanelEstudiantes.TabIndex = 6
         ' 
-        ' Pclogo
+        ' BtnMaestro
         ' 
-        Pclogo.Image = CType(resources.GetObject("Pclogo.Image"), Image)
-        Pclogo.Location = New Point(12, 12)
-        Pclogo.Name = "Pclogo"
-        Pclogo.Size = New Size(161, 75)
-        Pclogo.SizeMode = PictureBoxSizeMode.Zoom
-        Pclogo.TabIndex = 1
-        Pclogo.TabStop = False
-        ' 
-        ' PictureBox4
-        ' 
-        PictureBox4.Image = CType(resources.GetObject("PictureBox4.Image"), Image)
-        PictureBox4.Location = New Point(25, 248)
-        PictureBox4.Name = "PictureBox4"
-        PictureBox4.Size = New Size(33, 27)
-        PictureBox4.SizeMode = PictureBoxSizeMode.Zoom
-        PictureBox4.TabIndex = 10
-        PictureBox4.TabStop = False
-        ' 
-        ' PictureBox3
-        ' 
-        PictureBox3.Image = CType(resources.GetObject("PictureBox3.Image"), Image)
-        PictureBox3.Location = New Point(28, 204)
-        PictureBox3.Name = "PictureBox3"
-        PictureBox3.Size = New Size(25, 25)
-        PictureBox3.SizeMode = PictureBoxSizeMode.Zoom
-        PictureBox3.TabIndex = 9
-        PictureBox3.TabStop = False
-        ' 
-        ' PictureBox2
-        ' 
-        PictureBox2.BackColor = Color.Transparent
-        PictureBox2.Image = CType(resources.GetObject("PictureBox2.Image"), Image)
-        PictureBox2.Location = New Point(25, 161)
-        PictureBox2.Name = "PictureBox2"
-        PictureBox2.Size = New Size(31, 28)
-        PictureBox2.SizeMode = PictureBoxSizeMode.Zoom
-        PictureBox2.TabIndex = 8
-        PictureBox2.TabStop = False
-        ' 
-        ' PictureBox1
-        ' 
-        PictureBox1.Image = CType(resources.GetObject("PictureBox1.Image"), Image)
-        PictureBox1.Location = New Point(25, 118)
-        PictureBox1.Name = "PictureBox1"
-        PictureBox1.Size = New Size(28, 31)
-        PictureBox1.SizeMode = PictureBoxSizeMode.Zoom
-        PictureBox1.TabIndex = 7
-        PictureBox1.TabStop = False
-        ' 
-        ' Button4
-        ' 
-        Button4.Dock = DockStyle.Top
-        Button4.FlatAppearance.BorderSize = 0
-        Button4.FlatStyle = FlatStyle.Flat
-        Button4.Font = New Font("Yu Gothic UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Button4.ForeColor = SystemColors.ControlLightLight
-        Button4.Location = New Point(0, 235)
-        Button4.Name = "Button4"
-        Button4.Size = New Size(200, 40)
-        Button4.TabIndex = 6
-        Button4.Text = "Usuarios"
-        Button4.UseVisualStyleBackColor = True
-        ' 
-        ' Button3
-        ' 
-        Button3.Dock = DockStyle.Top
-        Button3.FlatAppearance.BorderSize = 0
-        Button3.FlatStyle = FlatStyle.Flat
-        Button3.Font = New Font("Yu Gothic UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Button3.ForeColor = SystemColors.ControlLightLight
-        Button3.Location = New Point(0, 195)
-        Button3.Name = "Button3"
-        Button3.Size = New Size(200, 40)
-        Button3.TabIndex = 5
-        Button3.Text = "Notas"
-        Button3.UseVisualStyleBackColor = True
-        ' 
-        ' Button2
-        ' 
-        Button2.Dock = DockStyle.Top
-        Button2.FlatAppearance.BorderSize = 0
-        Button2.FlatStyle = FlatStyle.Flat
-        Button2.Font = New Font("Yu Gothic UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Button2.ForeColor = SystemColors.ControlLightLight
-        Button2.Location = New Point(0, 155)
-        Button2.Name = "Button2"
-        Button2.Size = New Size(200, 40)
-        Button2.TabIndex = 4
-        Button2.Text = "Secciones"
-        Button2.UseVisualStyleBackColor = True
-        ' 
-        ' txtestudiante
-        ' 
-        txtestudiante.Dock = DockStyle.Top
-        txtestudiante.FlatAppearance.BorderSize = 0
-        txtestudiante.FlatStyle = FlatStyle.Flat
-        txtestudiante.Font = New Font("Yu Gothic UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        txtestudiante.ForeColor = SystemColors.ButtonHighlight
-        txtestudiante.Location = New Point(0, 115)
-        txtestudiante.Name = "txtestudiante"
-        txtestudiante.Size = New Size(200, 40)
-        txtestudiante.TabIndex = 3
-        txtestudiante.Text = "Estudiantes"
-        txtestudiante.UseVisualStyleBackColor = True
-        ' 
-        ' Label1
-        ' 
-        Label1.AutoSize = True
-        Label1.BackColor = Color.WhiteSmoke
-        Label1.Dock = DockStyle.Top
-        Label1.Location = New Point(0, 100)
-        Label1.Name = "Label1"
-        Label1.Size = New Size(282, 15)
-        Label1.TabIndex = 2
-        Label1.Text = "_______________________________________________________"
-        ' 
-        ' Panel2
-        ' 
-        Panel2.Controls.Add(Pclogo)
-        Panel2.Dock = DockStyle.Top
-        Panel2.Location = New Point(0, 0)
-        Panel2.Name = "Panel2"
-        Panel2.Size = New Size(200, 100)
-        Panel2.TabIndex = 0
-        ' 
-        ' Panel1
-        ' 
-        Panel1.BackColor = SystemColors.ControlDarkDark
-        Panel1.Controls.Add(PictureBox4)
-        Panel1.Controls.Add(PictureBox3)
-        Panel1.Controls.Add(PictureBox2)
-        Panel1.Controls.Add(PictureBox1)
-        Panel1.Controls.Add(Button4)
-        Panel1.Controls.Add(Button3)
-        Panel1.Controls.Add(Button2)
-        Panel1.Controls.Add(txtestudiante)
-        Panel1.Controls.Add(Label1)
-        Panel1.Controls.Add(Panel2)
-        Panel1.Dock = DockStyle.Left
-        Panel1.Location = New Point(0, 0)
-        Panel1.Name = "Panel1"
-        Panel1.Size = New Size(200, 450)
-        Panel1.TabIndex = 5
+        BtnMaestro.Dock = DockStyle.Top
+        BtnMaestro.FlatAppearance.BorderSize = 0
+        BtnMaestro.FlatStyle = FlatStyle.Flat
+        BtnMaestro.Font = New Font("Yu Gothic UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        BtnMaestro.ForeColor = SystemColors.ControlLightLight
+        BtnMaestro.Location = New Point(3, 64)
+        BtnMaestro.Name = "BtnMaestro"
+        BtnMaestro.Size = New Size(986, 40)
+        BtnMaestro.TabIndex = 11
+        BtnMaestro.Text = "Maestros"
+        BtnMaestro.UseVisualStyleBackColor = True
         ' 
         ' Nota
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(800, 450)
+        ClientSize = New Size(992, 788)
+        Controls.Add(BtnMaestro)
         Controls.Add(PanelEstudiantes)
-        Controls.Add(Panel1)
+        FormBorderStyle = FormBorderStyle.FixedSingle
         Name = "Nota"
         Text = "Nota"
         TabPage3.ResumeLayout(False)
@@ -486,14 +347,6 @@ Partial Class Nota
         TabPage4.PerformLayout()
         CType(DgvListado, ComponentModel.ISupportInitialize).EndInit()
         PanelEstudiantes.ResumeLayout(False)
-        CType(Pclogo, ComponentModel.ISupportInitialize).EndInit()
-        CType(PictureBox4, ComponentModel.ISupportInitialize).EndInit()
-        CType(PictureBox3, ComponentModel.ISupportInitialize).EndInit()
-        CType(PictureBox2, ComponentModel.ISupportInitialize).EndInit()
-        CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
-        Panel2.ResumeLayout(False)
-        Panel1.ResumeLayout(False)
-        Panel1.PerformLayout()
         ResumeLayout(False)
     End Sub
 
@@ -513,18 +366,6 @@ Partial Class Nota
     Friend WithEvents TabPage4 As TabPage
     Friend WithEvents Label8 As Label
     Friend WithEvents PanelEstudiantes As Panel
-    Friend WithEvents Pclogo As PictureBox
-    Friend WithEvents PictureBox4 As PictureBox
-    Friend WithEvents PictureBox3 As PictureBox
-    Friend WithEvents PictureBox2 As PictureBox
-    Friend WithEvents PictureBox1 As PictureBox
-    Friend WithEvents Button4 As Button
-    Friend WithEvents Button3 As Button
-    Friend WithEvents Button2 As Button
-    Friend WithEvents txtestudiante As Button
-    Friend WithEvents Label1 As Label
-    Friend WithEvents Panel2 As Panel
-    Friend WithEvents Panel1 As Panel
     Friend WithEvents tbxNota2 As Label
     Friend WithEvents tbxNota3 As Label
     Friend WithEvents tbxNota As Label
@@ -533,4 +374,6 @@ Partial Class Nota
     Friend WithEvents TxtNota3 As TextBox
     Friend WithEvents DgvListado As DataGridView
     Friend WithEvents BtnGenerarReporte As Button
+    Friend WithEvents BtnMaestro As Button
+    Friend WithEvents BtnGenerarReporte2 As Button
 End Class

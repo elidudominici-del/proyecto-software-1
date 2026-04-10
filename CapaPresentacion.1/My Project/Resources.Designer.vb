@@ -59,5 +59,15 @@ Namespace My.Resources
                 resourceCulture = value
             End Set
         End Property
+        
+        '''<summary>
+        '''  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        '''</summary>
+        Friend ReadOnly Property kissclipart_lecture_icon_clipart_computer_icons_lecture_clip_a_00cb68e2e2959d2a() As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = ResourceManager.GetObject("kissclipart-lecture-icon-clipart-computer-icons-lecture-clip-a-00cb68e2e2959d2a", resourceCulture)
+                Return CType(obj,System.Drawing.Bitmap)
+            End Get
+        End Property
     End Module
 End Namespace

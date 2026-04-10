@@ -1,6 +1,7 @@
 ﻿Imports CapaEntidades.CapaEntidades
 
 Public Class Menu
+
     Private Sub Pclogo_Click(sender As Object, e As EventArgs) Handles Pclogo.Click
 
     End Sub

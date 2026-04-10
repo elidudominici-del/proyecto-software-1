@@ -2,6 +2,7 @@
 Imports System.IO
 Imports iTextSharp.text
 Imports iTextSharp.text.pdf
+Imports MaterialSkin
 
 Public Class Nota
 
@@ -184,12 +185,83 @@ Public Class Nota
     End Sub
 
     Private Sub Nota_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        ' === MaterialSkin ===
+        Dim skinManager = MaterialSkinManager.Instance
+        skinManager.AddFormToManage(Me)
+        skinManager.Theme = MaterialSkinManager.Themes.LIGHT
+        skinManager.ColorScheme = New ColorScheme(
+        Primary.BlueGrey800,
+        Primary.BlueGrey900,
+        Primary.BlueGrey500,
+        Accent.LightBlue200,
+        TextShade.WHITE
+    )
+
+        Me.Text = "Gestión de Notas"
+        Me.BackColor = Color.FromArgb(245, 245, 245)
+
+        ' === Botones ===
+        EstiloBoton(BtnAgregar, Color.FromArgb(0, 150, 136))
+        EstiloBoton(BtnActualizar, Color.FromArgb(33, 150, 243))
+        EstiloBoton(BtnEditar, Color.FromArgb(255, 152, 0))
+        EstiloBoton(BtnEliminar, Color.FromArgb(244, 67, 54))
+
+        ' === TextBoxes ===
+        EstiloTextBox(TbxNombres)
+        EstiloTextBox(TbxApellidos)
+        EstiloTextBox(txtNota)
+        EstiloTextBox(TxtNota2)
+        EstiloTextBox(TxtNota3)
+
+        ' === Grid ===
+        EstiloGrid(DgbRegistroNotas)
+
         ActualizarGridNotas()
     End Sub
 
-    Private Sub txtestudiante_Click(sender As Object, e As EventArgs) Handles txtestudiante.Click
-        Estudiantes.Show()
-        Me.Hide()
+    Private Sub EstiloBoton(btn As Button, color As Color)
+        btn.BackColor = color
+        btn.ForeColor = Color.White
+        btn.FlatStyle = FlatStyle.Flat
+        btn.FlatAppearance.BorderSize = 0
+        btn.Font = New System.Drawing.Font("Segoe UI", 9, System.Drawing.FontStyle.Bold)
+        btn.Cursor = Cursors.Hand
+        btn.Height = 36
+    End Sub
+
+    Private Sub EstiloTextBox(tbx As TextBox)
+        tbx.BorderStyle = BorderStyle.FixedSingle
+        tbx.Font = New System.Drawing.Font("Segoe UI", 10, System.Drawing.FontStyle.Bold)
+        tbx.BackColor = Color.White
+        tbx.ForeColor = Color.FromArgb(55, 71, 79)
+    End Sub
+
+    Private Sub EstiloGrid(dgv As DataGridView)
+        dgv.BackgroundColor = Color.White
+        dgv.BorderStyle = BorderStyle.None
+        dgv.RowHeadersVisible = False
+        dgv.GridColor = Color.FromArgb(220, 220, 220)
+        dgv.Font = New System.Drawing.Font("Segoe UI", 11, System.Drawing.FontStyle.Bold)
+        dgv.RowTemplate.Height = 35
+        dgv.DefaultCellStyle.BackColor = Color.White
+        dgv.DefaultCellStyle.ForeColor = Color.FromArgb(55, 71, 79)
+        dgv.DefaultCellStyle.SelectionBackColor = Color.FromArgb(0, 150, 136)
+        dgv.DefaultCellStyle.SelectionForeColor = Color.White
+        dgv.AlternatingRowsDefaultCellStyle.BackColor = Color.FromArgb(245, 245, 245)
+        dgv.ColumnHeadersDefaultCellStyle.BackColor = Color.FromArgb(55, 71, 79)
+        dgv.ColumnHeadersDefaultCellStyle.ForeColor = Color.White
+        dgv.ColumnHeadersDefaultCellStyle.Font = New System.Drawing.Font("Segoe UI", 12, System.Drawing.FontStyle.Bold)
+        dgv.ColumnHeadersHeight = 40
+        dgv.EnableHeadersVisualStyles = False
+    End Sub
+
+    Private Sub txtestudiante_Click(sender As Object, e As EventArgs)
+        Estudiantes.Show
+        Hide
+    End Sub
+    Private Sub txtUsuarios_Click(sender As Object, e As EventArgs)
+        Usuarios.Show()
+        Hide()
     End Sub
 
     Private Sub DgbRegistroNotas_CellContentClick(sender As Object, e As DataGridViewCellEventArgs) Handles DgbRegistroNotas.CellContentClick
@@ -199,8 +271,29 @@ Public Class Nota
     Private Sub DgvListado_CellContentClick(sender As Object, e As DataGridViewCellEventArgs) Handles DgvListado.CellContentClick
 
     End Sub
+    Private Sub Button4_Click(sender As Object, e As EventArgs)
+        Dim frm As New Usuarios
+        frm.Show
+        Hide
+    End Sub
 
-    Private Sub BtnGenerarReporte_Click(sender As Object, e As EventArgs) Handles BtnGenerarReporte.Click
+
+    Private Sub Button1_Click(sender As Object, e As EventArgs)
+        Dim frm As New maestros
+        frm.Show
+    End Sub
+
+    Private Sub Button3_Click(sender As Object, e As EventArgs)
+
+    End Sub
+
+    Private Sub Button2_Click(sender As Object, e As EventArgs)
+        Dim formSecciones As New secciones
+        formSecciones.Show
+    End Sub
+
+    Private Sub BtnGenerarReporte2_Click(sender As Object, e As EventArgs) Handles BtnGenerarReporte2.Click
+
         ' 1. Validamos que la tabla tenga datos
         If DgbRegistroNotas.Rows.Count = 0 Then
             MessageBox.Show("No hay datos en la tabla para generar el reporte.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Warning)
